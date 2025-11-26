@@ -1,6 +1,6 @@
 # ISOT Fake News Detection — Project README
 
-**Author:** Muhamamd Yousaf (GitHub: `myousaf179`) — *This README is written by me, Muhamamd Yousaf.*
+**Author:** Muhamamd Yousaf (GitHub: `myousaf179`) *
 
 ---
 
@@ -108,25 +108,11 @@ The notebook includes visualizations and prints summary metrics. You can optiona
 
 ---
 
-## Citation / Acknowledgements
-
-If you reuse the ISOT dataset in a publication, please cite the ISOT Research Lab dataset and any original paper describing it (refer to the ISOT Research Lab website for the canonical citation). Acknowledge other libraries and researchers whose code or datasets you reuse.
-
----
-
-## License
-
-This repository uses the **MIT License** by default. Add `LICENSE` file if you want a different license.
-
----
 
 ## Contact
 
-MuhmmadYousaf — GitHub: `myousaf179`
+MuhmmadYousaf — GitHub: `myousaf179` 
 
-If you want me to adapt this README (add code snippets, include explicit commands to run specific cells, or pin exact dependency versions), tell me which details to include and I will update the file.
+
 
 ---
-
-*Prepared automatically for upload to GitHub.*
-
